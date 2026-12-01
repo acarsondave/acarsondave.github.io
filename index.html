@@ -28,6 +28,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/martian-mono-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"David Uche","jobTitle":"Mobile & Full Stack Engineer","url":"https://acarsondave.github.io/","email":"mailto:acarsondev@gmail.com","sameAs":["https://github.com/acarsondave","https://www.linkedin.com/in/uche-chimdindu-david"],"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Lagos"},"knowsAbout":["Flutter","React Native","Swift","TypeScript","Hono","Cloudflare Workers","Node.js","React","Next.js"]}
@@ -40,7 +41,7 @@
   <div class="wrap top-in">
     <a class="brand" href="#main" aria-label="David Uche, back to top">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M6.5 9.5h3.7c4 0 6.1 2.4 6.1 6.5s-2.1 6.5-6.1 6.5H6.5z"/><path class="u" d="M19 9.5v7.2c0 3.7 1.4 5.8 3.5 5.8S26 20.4 26 16.7V9.5"/></svg>
-      <span>David Uche</span>
+      <span class="brand-name">David Uche</span>
     </a>
     <nav aria-label="Primary">
       <ul>
@@ -48,7 +49,6 @@
         <li class="nav-link"><a href="#experience">Experience</a></li>
         <li class="nav-link"><a href="#skills">Skills</a></li>
         <li class="nav-link"><a href="#contact">Contact</a></li>
-        <li><a class="btn btn-sm" href="cv/David-Uche-CV.pdf" download="David-Uche-CV.pdf"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5M4.75 6.75 8 10l3.25-3.25M3 13h10"/></svg>Download CV</a></li>
       </ul>
     </nav>
   </div>
@@ -57,32 +57,38 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap hero-in">
-      <div class="hero-copy">
+      <div class="hero-top">
         <div class="who">
-          <picture>
-            <source srcset="img/david.webp" type="image/webp">
-            <img src="img/david.jpg" width="64" height="64" alt="Portrait of David Uche">
-          </picture>
-          <p><strong>David Uche</strong><span>Mobile &amp; Full Stack Engineer</span></p>
+          <span class="portrait">
+            <picture>
+              <source srcset="img/david.webp" type="image/webp">
+              <img src="img/david.jpg" width="64" height="64" alt="Portrait of David Uche">
+            </picture>
+          </span>
+          <p class="who-txt"><strong>David Uche</strong><span>Mobile &amp; Full Stack Engineer</span></p>
+          <p class="status"><span class="dot" aria-hidden="true"></span>Open to remote roles</p>
         </div>
         <h1 id="hero-h"><span class="nw">I build mobile apps</span> <span class="nw">and the backends</span> <span class="nw">that run them.</span></h1>
+      </div>
+      <div class="hero-copy">
         <p class="lead">Flutter, React Native and native Swift on the client. TypeScript, Hono and Cloudflare Workers on the server. Right now I build the Moneque wallet, live on the App Store and Google Play.</p>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Open to remote mobile and full stack roles</p>
-        <div class="actions">
-          <a class="btn btn-solid" href="mailto:acarsondev@gmail.com">Email me</a>
-          <a class="btn" href="cv/David-Uche-CV.pdf" download="David-Uche-CV.pdf"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5M4.75 6.75 8 10l3.25-3.25M3 13h10"/></svg>Download CV</a>
+        <div class="cta">
+          <div class="actions">
+            <a class="btn btn-solid" href="mailto:acarsondev@gmail.com">Email me</a>
+            <a class="btn" href="cv/David-Uche-CV.pdf" download="David-Uche-CV.pdf"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5M4.75 6.75 8 10l3.25-3.25M3 13h10"/></svg>Download CV</a>
+          </div>
+          <ul class="social" aria-label="Profiles">
+            <li><a href="https://github.com/acarsondave" rel="me noopener"><svg class="ico-f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg>GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/uche-chimdindu-david" rel="me noopener"><svg class="ico-f" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a></li>
+          </ul>
         </div>
-        <ul class="social" aria-label="Profiles">
-          <li><a href="https://github.com/acarsondave" rel="me noopener">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/uche-chimdindu-david" rel="me noopener">LinkedIn</a></li>
-        </ul>
       </div>
 
       <div class="live" role="group" aria-labelledby="live-h">
-        <h2 id="live-h">Live in production</h2>
+        <h2 id="live-h" class="label">Live in production</h2>
         <ul>
           <li>
-            <img src="img/moneque.webp" width="52" height="52" alt="">
+            <img src="img/moneque.webp" width="44" height="44" alt="">
             <div class="live-txt"><strong>Moneque</strong><span>Fintech wallet · iOS and Android</span></div>
             <div class="live-links">
               <a href="https://apps.apple.com/app/id6796786899" rel="noopener">App Store<span class="vh"> listing for Moneque</span></a>
@@ -90,14 +96,14 @@
             </div>
           </li>
           <li>
-            <img src="img/pingcharm.webp" width="52" height="52" alt="">
+            <img src="img/pingcharm.webp" width="44" height="44" alt="">
             <div class="live-txt"><strong>Pingcharm</strong><span>AI keyboard · iOS</span></div>
             <div class="live-links">
               <a href="https://apps.apple.com/app/id6759834337" rel="noopener">App Store<span class="vh"> listing for Pingcharm</span></a>
             </div>
           </li>
           <li>
-            <img src="img/minirec.webp" width="52" height="52" alt="">
+            <img src="img/minirec.webp" width="44" height="44" alt="">
             <div class="live-txt"><strong>MiniRec</strong><span>Program matching · Web</span></div>
             <div class="live-links">
               <a href="https://www.minirecc.com/" rel="noopener">minirecc.com<span class="vh"> (MiniRec)</span></a>
@@ -110,29 +116,37 @@
 
   <section id="work" class="sec work" aria-labelledby="work-h">
     <div class="wrap">
-      <h2 id="work-h" class="sec-h">Selected work</h2>
+      <div class="sec-top">
+        <p class="label" aria-hidden="true">01</p>
+        <h2 id="work-h" class="sec-h sec-h-xl">Selected work</h2>
+      </div>
 
-      <article class="case" aria-labelledby="c-moneque">
-        <header class="case-side">
-          <img class="case-icon" src="img/moneque.webp" width="56" height="56" alt="">
-          <h3 id="c-moneque">Moneque</h3>
-          <p class="case-kind">Fintech wallet</p>
+      <article class="case reveal" aria-labelledby="c-moneque">
+        <header class="case-head">
+          <img class="case-icon" src="img/moneque.webp" width="64" height="64" alt="">
+          <div>
+            <h3 id="c-moneque">Moneque</h3>
+            <p class="case-kind">Fintech wallet</p>
+          </div>
           <dl class="case-meta">
             <div><dt>Role</dt><dd>Mobile &amp; Full Stack Engineer</dd></div>
-            <div><dt>When</dt><dd class="num">Jul 2026 – Present</dd></div>
+            <div><dt>When</dt><dd>Jul 2026 – Present</dd></div>
           </dl>
-          <p class="case-links">
-            <a class="btn btn-sm" href="https://apps.apple.com/app/id6796786899" rel="noopener">App Store<span class="vh"> listing for Moneque</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-            <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=app.moneque.wallet" rel="noopener">Google Play<span class="vh"> listing for Moneque</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-          </p>
         </header>
+        <figure class="case-vis shot">
+          <picture>
+            <source srcset="img/moneque-shot.webp" type="image/webp">
+            <img src="img/moneque-shot.jpg" width="640" height="1391" loading="lazy" decoding="async" alt="Moneque App Store screenshot, Pay online in dollars: the USD virtual card screen with balance, Add money and recent spending.">
+          </picture>
+          <figcaption class="label">App Store screenshot</figcaption>
+        </figure>
         <div class="case-body">
           <p class="case-sum">A wallet for bank transfers, bill payments, USD virtual cards and KYC verification. I build the Flutter app for iOS and Android and the TypeScript backend behind it.</p>
           <figure class="metric">
-            <figcaption><span>Home screen load time</span><b>53% faster</b></figcaption>
+            <figcaption><b class="metric-n">53%</b><span>less time to load the home screen</span></figcaption>
             <div class="bars" style="--max:358">
-              <div class="bar-row"><span class="bar-l">Before</span><span class="bar" style="--v:358"></span><span class="bar-v num">358&nbsp;ms</span></div>
-              <div class="bar-row is-after"><span class="bar-l">After</span><span class="bar" style="--v:167"></span><span class="bar-v num">167&nbsp;ms</span></div>
+              <div class="bar-row"><span class="bar-l">Before</span><span class="bar"><i style="--v:358"></i></span><span class="bar-v">358&nbsp;ms</span></div>
+              <div class="bar-row is-after"><span class="bar-l">After</span><span class="bar"><i style="--v:167"></i></span><span class="bar-v">167&nbsp;ms</span></div>
             </div>
           </figure>
           <ul class="points">
@@ -141,52 +155,30 @@
             <li>Cut home screen load from 358&nbsp;ms to 167&nbsp;ms by restructuring backend read paths and running edge queries concurrently.</li>
             <li>Automated iOS and Android releases with GitHub Actions and Xcode Cloud, with crash triage in Crashlytics.</li>
           </ul>
-          <ul class="stack" aria-label="Stack">
-            <li>Flutter</li><li>Dart</li><li>TypeScript</li><li>Hono</li><li>Cloudflare Workers</li><li>GitHub Actions</li><li>Xcode Cloud</li>
-          </ul>
         </div>
-        <figure class="shot">
-          <picture>
-            <source srcset="img/moneque-card.webp" type="image/webp">
-            <img src="img/moneque-card.jpg" width="480" height="1043" loading="lazy" decoding="async" alt="Moneque App Store screenshot: the USD virtual card screen with balance, Add money and recent spending.">
-          </picture>
-        </figure>
+        <div class="case-foot">
+          <ul class="stack" aria-label="Stack"><li>Flutter</li><li>Dart</li><li>TypeScript</li><li>Hono</li><li>Cloudflare Workers</li><li>GitHub Actions</li><li>Xcode Cloud</li></ul>
+          <p class="case-links">
+            <a class="btn btn-sm" href="https://apps.apple.com/app/id6796786899" rel="noopener">App Store<span class="vh"> listing for Moneque</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+            <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=app.moneque.wallet" rel="noopener">Google Play<span class="vh"> listing for Moneque</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          </p>
+        </div>
       </article>
 
-      <article class="case" aria-labelledby="c-realty">
-        <header class="case-side">
+      <article class="case reveal" aria-labelledby="c-realty">
+        <header class="case-head">
           <span class="case-icon case-icon-txt" aria-hidden="true">RC</span>
-          <h3 id="c-realty">RealtyConnect</h3>
-          <p class="case-kind">Hong Kong proptech</p>
+          <div>
+            <h3 id="c-realty">RealtyConnect</h3>
+            <p class="case-kind">Hong Kong proptech</p>
+          </div>
           <dl class="case-meta">
             <div><dt>Role</dt><dd>Independent engineer</dd></div>
             <div><dt>Type</dt><dd>Client project</dd></div>
           </dl>
-          <p class="case-links"><span class="private"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5"/><path d="M5.5 7V5.25a2.5 2.5 0 0 1 5 0V7"/></svg>Private client work</span></p>
         </header>
-        <div class="case-body">
-          <p class="case-sum">A Hong Kong property platform: a bilingual English and Traditional Chinese Flutter app with a React admin portal.</p>
-          <figure class="metric">
-            <figcaption><span>Listing latency</span><b>92% lower at p50</b></figcaption>
-            <div class="bars" style="--max:989">
-              <div class="bar-group">p50</div>
-              <div class="bar-row"><span class="bar-l">Before</span><span class="bar" style="--v:535"></span><span class="bar-v num">535&nbsp;ms</span></div>
-              <div class="bar-row is-after"><span class="bar-l">After</span><span class="bar" style="--v:43"></span><span class="bar-v num">43&nbsp;ms</span></div>
-              <div class="bar-group">p95</div>
-              <div class="bar-row"><span class="bar-l">Before</span><span class="bar" style="--v:989"></span><span class="bar-v num">989&nbsp;ms</span></div>
-              <div class="bar-row is-after"><span class="bar-l">After</span><span class="bar" style="--v:317"></span><span class="bar-v num">317&nbsp;ms</span></div>
-            </div>
-          </figure>
-          <ul class="points">
-            <li>Moved the database to an APAC region and cached listings at the edge on Cloudflare Workers.</li>
-            <li>Load tested the API with k6 at 250&nbsp;requests per second: 99.99% of requests succeeded.</li>
-            <li>Built an LLM extraction pipeline that turns unstructured WhatsApp and WeChat property messages into validated, structured listings.</li>
-          </ul>
-          <ul class="stack" aria-label="Stack">
-            <li>Flutter</li><li>React</li><li>TypeScript</li><li>Cloudflare Workers</li><li>k6</li><li>LLM extraction</li>
-          </ul>
-        </div>
-        <figure class="shot flow" aria-label="How a RealtyConnect listing gets from a chat message to the apps">
+        <figure class="case-vis flow" aria-labelledby="flow-cap-rc">
+          <figcaption id="flow-cap-rc" class="label">How a listing gets from a chat message to the apps</figcaption>
           <ol>
             <li><b>WhatsApp and WeChat</b><span>Unstructured property messages</span></li>
             <li><b>LLM extraction</b><span>Message text into listing fields</span></li>
@@ -195,21 +187,52 @@
             <li><b>Flutter app and React admin</b><span>English and Traditional Chinese</span></li>
           </ol>
         </figure>
+        <div class="case-body">
+          <p class="case-sum">A Hong Kong property platform: a bilingual English and Traditional Chinese Flutter app with a React admin portal.</p>
+          <figure class="metric">
+            <figcaption><b class="metric-n">92%</b><span>lower listing latency at p50</span></figcaption>
+            <div class="bars" style="--max:989">
+              <div class="bar-group">p50</div>
+              <div class="bar-row"><span class="bar-l">Before</span><span class="bar"><i style="--v:535"></i></span><span class="bar-v">535&nbsp;ms</span></div>
+              <div class="bar-row is-after"><span class="bar-l">After</span><span class="bar"><i style="--v:43"></i></span><span class="bar-v">43&nbsp;ms</span></div>
+              <div class="bar-group">p95</div>
+              <div class="bar-row"><span class="bar-l">Before</span><span class="bar"><i style="--v:989"></i></span><span class="bar-v">989&nbsp;ms</span></div>
+              <div class="bar-row is-after"><span class="bar-l">After</span><span class="bar"><i style="--v:317"></i></span><span class="bar-v">317&nbsp;ms</span></div>
+            </div>
+          </figure>
+          <ul class="points">
+            <li>Moved the database to an APAC region and cached listings at the edge on Cloudflare Workers.</li>
+            <li>Load tested the API with k6 at 250&nbsp;requests per second: 99.99% of requests succeeded.</li>
+            <li>Built an LLM extraction pipeline that turns unstructured WhatsApp and WeChat property messages into validated, structured listings.</li>
+          </ul>
+        </div>
+        <div class="case-foot">
+          <ul class="stack" aria-label="Stack"><li>Flutter</li><li>React</li><li>TypeScript</li><li>Cloudflare Workers</li><li>k6</li><li>LLM extraction</li></ul>
+          <p class="case-links"><span class="private"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5"/><path d="M5.5 7V5.25a2.5 2.5 0 0 1 5 0V7"/></svg>Private client work</span></p>
+        </div>
       </article>
 
-      <article class="case" aria-labelledby="c-pingcharm">
-        <header class="case-side">
-          <img class="case-icon" src="img/pingcharm.webp" width="56" height="56" alt="">
-          <h3 id="c-pingcharm">Pingcharm</h3>
-          <p class="case-kind">AI keyboard for iOS</p>
+      <article class="case reveal" aria-labelledby="c-pingcharm">
+        <header class="case-head">
+          <img class="case-icon" src="img/pingcharm.webp" width="64" height="64" alt="">
+          <div>
+            <h3 id="c-pingcharm">Pingcharm</h3>
+            <p class="case-kind">AI keyboard for iOS</p>
+          </div>
           <dl class="case-meta">
             <div><dt>Type</dt><dd>Own product</dd></div>
-            <div><dt>When</dt><dd class="num">2025 – 2026</dd></div>
+            <div><dt>When</dt><dd>2025 – 2026</dd></div>
           </dl>
-          <p class="case-links">
-            <a class="btn btn-sm" href="https://apps.apple.com/app/id6759834337" rel="noopener">App Store<span class="vh"> listing for Pingcharm</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-          </p>
         </header>
+        <figure class="case-vis flow" aria-labelledby="flow-cap-pc">
+          <figcaption id="flow-cap-pc" class="label">How a reply gets from the chat to the keyboard</figcaption>
+          <ol>
+            <li><b>Chat on screen</b><span>Any messaging app, captured from the keyboard</span></li>
+            <li><b>On-device OCR</b><span>Swift keyboard extension reads the text</span></li>
+            <li><b>LLM failover</b><span>Cloudflare Workers switch providers during an outage</span></li>
+            <li><b>Suggested replies</b><span>Ready to insert, right in the keyboard</span></li>
+          </ol>
+        </figure>
         <div class="case-body">
           <p class="case-sum">An iOS keyboard that reads the conversation on screen and suggests replies.</p>
           <ul class="points">
@@ -217,37 +240,36 @@
             <li>Built the React Native companion app that ships alongside it.</li>
             <li>Built multi-provider LLM failover on Cloudflare Workers, so replies keep working when a provider has an outage.</li>
           </ul>
-          <ul class="stack" aria-label="Stack">
-            <li>Swift</li><li>React Native</li><li>TypeScript</li><li>Cloudflare Workers</li><li>On-device OCR</li>
-          </ul>
         </div>
-        <figure class="shot">
-          <picture>
-            <source srcset="img/pingcharm-keyboard.webp" type="image/webp">
-            <img src="img/pingcharm-keyboard.jpg" width="480" height="1040" loading="lazy" decoding="async" alt="Pingcharm App Store screenshot: the custom keyboard open in a chat, showing a suggested reply.">
-          </picture>
-        </figure>
+        <div class="case-foot">
+          <ul class="stack" aria-label="Stack"><li>Swift</li><li>React Native</li><li>TypeScript</li><li>Cloudflare Workers</li><li>On-device OCR</li></ul>
+          <p class="case-links">
+            <a class="btn btn-sm" href="https://apps.apple.com/app/id6759834337" rel="noopener">App Store<span class="vh"> listing for Pingcharm</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          </p>
+        </div>
       </article>
 
       <div class="more" role="group" aria-labelledby="more-h">
         <h3 id="more-h" class="more-h">More projects</h3>
         <div class="more-grid">
-          <article class="mini" aria-labelledby="c-foldbooth">
-            <img src="img/foldbooth.webp" width="48" height="48" alt="">
-            <div>
-              <h4 id="c-foldbooth">Foldbooth <span class="num">2026</span></h4>
-              <p>An event camera app in Flutter with a custom Swift plugin on AVFoundation. Guests scan a QR code to join a shared album, stored on Cloudflare Workers, D1 and R2.</p>
-              <ul class="stack" aria-label="Stack"><li>Flutter</li><li>Swift</li><li>AVFoundation</li><li>D1</li><li>R2</li></ul>
+          <article class="mini reveal" aria-labelledby="c-foldbooth">
+            <div class="mini-head">
+              <img src="img/foldbooth.webp" width="56" height="56" alt="">
+              <h4 id="c-foldbooth">Foldbooth</h4>
+              <span class="mini-year">2026</span>
             </div>
+            <p>An event camera app in Flutter with a custom Swift plugin on AVFoundation. Guests scan a QR code to join a shared album, stored on Cloudflare Workers, D1 and R2.</p>
+            <ul class="stack" aria-label="Stack"><li>Flutter</li><li>Swift</li><li>AVFoundation</li><li>D1</li><li>R2</li></ul>
           </article>
-          <article class="mini" aria-labelledby="c-minirec">
-            <img src="img/minirec.webp" width="48" height="48" alt="">
-            <div>
-              <h4 id="c-minirec">MiniRec <span class="num">2025</span></h4>
-              <p>Matches students with university programs. Async LangChain pipelines run multi-model inference over BullMQ and Redis inside a Next.js and Prisma app.</p>
-              <ul class="stack" aria-label="Stack"><li>Next.js</li><li>Prisma</li><li>LangChain</li><li>BullMQ</li><li>Redis</li></ul>
-              <p class="mini-link"><a href="https://www.minirecc.com/" rel="noopener">minirecc.com<span class="vh"> (MiniRec)</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+          <article class="mini reveal" aria-labelledby="c-minirec">
+            <div class="mini-head">
+              <img src="img/minirec.webp" width="56" height="56" alt="">
+              <h4 id="c-minirec">MiniRec</h4>
+              <span class="mini-year">2025</span>
             </div>
+            <p>Matches students with university programs. Async LangChain pipelines run multi-model inference over BullMQ and Redis inside a Next.js and Prisma app.</p>
+            <ul class="stack" aria-label="Stack"><li>Next.js</li><li>Prisma</li><li>LangChain</li><li>BullMQ</li><li>Redis</li></ul>
+            <p class="mini-link"><a class="btn btn-sm" href="https://www.minirecc.com/" rel="noopener">minirecc.com<span class="vh"> (MiniRec)</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
           </article>
         </div>
       </div>
@@ -256,81 +278,109 @@
 
   <section id="experience" class="sec xp" aria-labelledby="xp-h">
     <div class="wrap">
-      <h2 id="xp-h" class="sec-h">Experience</h2>
+      <div class="sec-top">
+        <p class="label" aria-hidden="true">02</p>
+        <h2 id="xp-h" class="sec-h">Experience</h2>
+      </div>
       <ol class="timeline">
-        <li>
-          <p class="t-when num">Jul 2026 – Present</p>
-          <div class="t-body">
-            <h3>Mobile &amp; Full Stack Engineer</h3>
+        <li class="is-now">
+          <p class="t-when">Jul 2026 – Present</p>
+          <div class="t-head">
+            <h3>Mobile &amp; Full Stack Engineer<span class="now">Now</span></h3>
             <p class="t-kind"><span class="at">Moneque</span> · Full-time</p>
-            <p>Flutter wallet for iOS and Android and its TypeScript backend on Cloudflare Workers. Idempotent payment webhooks, a 53% faster home screen and automated store releases.</p>
           </div>
+          <p class="t-desc">Flutter wallet for iOS and Android and its TypeScript backend on Cloudflare Workers. Idempotent payment webhooks, a 53% faster home screen and automated store releases.</p>
         </li>
         <li>
-          <p class="t-when num">May 2023 – Jun 2026</p>
-          <div class="t-body">
+          <p class="t-when">May 2023 – Jun 2026</p>
+          <div class="t-head">
             <h3>Independent Software Engineer</h3>
             <p class="t-kind"><span class="at">Product and client contracts</span> · Contract</p>
-            <p>Built RealtyConnect for a Hong Kong proptech client. Shipped my own fintech and consumer AI apps, with GitHub Actions deploys to AWS and Cloudflare and multi-currency billing.</p>
           </div>
+          <p class="t-desc">Built RealtyConnect for a Hong Kong proptech client. Shipped my own fintech and consumer AI apps, with GitHub Actions deploys to AWS and Cloudflare and multi-currency billing.</p>
         </li>
         <li>
-          <p class="t-when num">Jan 2025 – May 2025</p>
-          <div class="t-body">
+          <p class="t-when">Jan 2025 – May 2025</p>
+          <div class="t-head">
             <h3>DevOps and Cloud Instructor</h3>
             <p class="t-kind"><span class="at">Oceangate Tech Academy</span> · Contract, concurrent</p>
-            <p>Taught AWS architecture and containerized deployment to certification-track students. Ran hands-on labs on Docker, Linux hardening, vulnerability assessment and GitHub Actions CI/CD.</p>
           </div>
+          <p class="t-desc">Taught AWS architecture and containerized deployment to certification-track students. Ran hands-on labs on Docker, Linux hardening, vulnerability assessment and GitHub Actions CI/CD.</p>
         </li>
         <li>
-          <p class="t-when num">Nov 2020 – Apr 2023</p>
-          <div class="t-body">
+          <p class="t-when">Nov 2020 – Apr 2023</p>
+          <div class="t-head">
             <h3>Freelance Backend &amp; Web Engineer</h3>
             <p class="t-kind"><span class="at">Upwork</span> · Freelance, Top Rated</p>
-            <p>Built web apps, internal dashboards and REST APIs for small businesses in Django, Flask and Laravel: payments, role-based access and webhook-driven order automation. Kept their Linux and Nginx servers running in production.</p>
           </div>
+          <p class="t-desc">Built web apps, internal dashboards and REST APIs for small businesses in Django, Flask and Laravel: payments, role-based access and webhook-driven order automation. Kept their Linux and Nginx servers running in production.</p>
         </li>
         <li>
-          <p class="t-when num">Sep 2019 – Sep 2020</p>
-          <div class="t-body">
+          <p class="t-when">Sep 2019 – Sep 2020</p>
+          <div class="t-head">
             <h3>Mobile Developer Intern</h3>
             <p class="t-kind"><span class="at">Soneca</span> · Internship</p>
-            <p>Built Flutter and Android SDK screens on REST APIs for e-government and education apps, and fixed Android lifecycle crashes.</p>
           </div>
+          <p class="t-desc">Built Flutter and Android SDK screens on REST APIs for e-government and education apps, and fixed Android lifecycle crashes.</p>
         </li>
         <li>
-          <p class="t-when num">Jan 2019 – Jul 2019</p>
-          <div class="t-body">
+          <p class="t-when">Jan 2019 – Jul 2019</p>
+          <div class="t-head">
             <h3>Software Engineering Intern</h3>
             <p class="t-kind"><span class="at">DevAmplify</span> · Internship</p>
-            <p>Built React, Angular and TypeScript components and Node.js endpoints with Firebase auth for client web apps.</p>
           </div>
+          <p class="t-desc">Built React, Angular and TypeScript components and Node.js endpoints with Firebase auth for client web apps.</p>
         </li>
       </ol>
       <div class="edu">
-        <h3>Education</h3>
-        <p><strong>B.Sc. Computer Science</strong> <span>University of Lagos</span></p>
+        <h3 class="t-when">Education</h3>
+        <div class="t-head">
+          <p class="edu-deg">B.Sc. Computer Science</p>
+          <p class="t-kind"><span class="at">University of Lagos</span></p>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="skills" class="sec skills" aria-labelledby="skills-h">
     <div class="wrap">
-      <h2 id="skills-h" class="sec-h">Skills</h2>
-      <dl class="skill-grid">
-        <div><dt>Mobile</dt><dd><span class="nw">Flutter</span>, <span class="nw">React Native</span>, <span class="nw">Expo</span>, <span class="nw">Swift</span>, <span class="nw">UIKit</span>, <span class="nw">Android SDK</span>, <span class="nw">Riverpod</span>, <span class="nw">App Store Connect</span>, <span class="nw">Google Play Console</span>, <span class="nw">Xcode Cloud</span></dd></div>
-        <div><dt>Backend and cloud</dt><dd><span class="nw">Node.js</span>, <span class="nw">Hono</span>, <span class="nw">Express</span>, <span class="nw">Cloudflare Workers (D1, R2)</span>, <span class="nw">AWS</span>, <span class="nw">Docker</span>, <span class="nw">REST</span>, <span class="nw">GraphQL</span>, <span class="nw">webhooks</span>, <span class="nw">Prisma</span>, <span class="nw">Drizzle ORM</span>, <span class="nw">Nginx</span>, <span class="nw">Django</span>, <span class="nw">Flask</span>, <span class="nw">Laravel</span></dd></div>
-        <div><dt>Web and data</dt><dd><span class="nw">React</span>, <span class="nw">Next.js</span>, <span class="nw">Vite</span>, <span class="nw">Tailwind CSS</span>, <span class="nw">TanStack Query</span>, <span class="nw">PostgreSQL</span>, <span class="nw">MySQL</span>, <span class="nw">SQLite</span>, <span class="nw">Redis</span>, <span class="nw">Firestore</span>, <span class="nw">MongoDB</span></dd></div>
-        <div><dt>Languages</dt><dd><span class="nw">TypeScript</span>, <span class="nw">JavaScript</span>, <span class="nw">Dart</span>, <span class="nw">Swift</span>, <span class="nw">Python</span>, <span class="nw">PHP</span>, <span class="nw">SQL</span>, <span class="nw">Bash</span></dd></div>
-        <div><dt>AI</dt><dd><span class="nw">LangChain</span>, <span class="nw">LLM integration</span>, <span class="nw">structured outputs</span>, <span class="nw">RAG</span>, <span class="nw">on-device OCR (ML Kit)</span></dd></div>
-        <div><dt>Testing and DevOps</dt><dd><span class="nw">Jest</span>, <span class="nw">Vitest</span>, <span class="nw">Flutter widget and integration tests</span>, <span class="nw">k6 load testing</span>, <span class="nw">GitHub Actions</span>, <span class="nw">CI/CD</span>, <span class="nw">Linux</span>, <span class="nw">Git</span>, <span class="nw">Agile/Scrum</span></dd></div>
-      </dl>
+      <div class="sec-top">
+        <p class="label" aria-hidden="true">03</p>
+        <h2 id="skills-h" class="sec-h">Skills</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="sk">
+          <h3 class="label">Mobile</h3>
+          <ul class="chips"><li>Flutter</li><li>React Native</li><li>Expo</li><li>Swift</li><li>UIKit</li><li>Android SDK</li><li>Riverpod</li><li>App Store Connect</li><li>Google Play Console</li><li>Xcode Cloud</li></ul>
+        </div>
+        <div class="sk">
+          <h3 class="label">Backend and cloud</h3>
+          <ul class="chips"><li>Node.js</li><li>Hono</li><li>Express</li><li>Cloudflare Workers (D1, R2)</li><li>AWS</li><li>Docker</li><li>REST</li><li>GraphQL</li><li>webhooks</li><li>Prisma</li><li>Drizzle ORM</li><li>Nginx</li><li>Django</li><li>Flask</li><li>Laravel</li></ul>
+        </div>
+        <div class="sk">
+          <h3 class="label">Web and data</h3>
+          <ul class="chips"><li>React</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li><li>TanStack Query</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>Redis</li><li>Firestore</li><li>MongoDB</li></ul>
+        </div>
+        <div class="sk">
+          <h3 class="label">Languages</h3>
+          <ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>Dart</li><li>Swift</li><li>Python</li><li>PHP</li><li>SQL</li><li>Bash</li></ul>
+        </div>
+        <div class="sk">
+          <h3 class="label">AI</h3>
+          <ul class="chips"><li>LangChain</li><li>LLM integration</li><li>structured outputs</li><li>RAG</li><li>on-device OCR (ML Kit)</li></ul>
+        </div>
+        <div class="sk">
+          <h3 class="label">Testing and DevOps</h3>
+          <ul class="chips"><li>Jest</li><li>Vitest</li><li>Flutter widget and integration tests</li><li>k6 load testing</li><li>GitHub Actions</li><li>CI/CD</li><li>Linux</li><li>Git</li><li>Agile/Scrum</li></ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="contact" class="sec contact" aria-labelledby="contact-h">
     <div class="wrap contact-in">
       <div>
+        <p class="label" aria-hidden="true">04</p>
         <h2 id="contact-h">Hiring for mobile or full stack?</h2>
         <p class="contact-line">I'm open to remote roles. Email is the fastest way to reach me.</p>
       </div>
@@ -364,6 +414,14 @@ for (const b of document.querySelectorAll("[data-copy]")) {
     catch { b.textContent = "Press Ctrl+C"; }
     setTimeout(() => { b.textContent = "Copy"; }, 1800);
   });
+}
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const els = document.querySelectorAll(".reveal");
+  const io = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }, { rootMargin: "0px 0px -10% 0px" });
+  document.documentElement.classList.add("motion");
+  for (const el of els) io.observe(el);
 }
 </script>
 </body>
